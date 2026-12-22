@@ -27,7 +27,7 @@ The goal is to understand how users interact with the app and identify insights 
 
 **Raw Data → Excel → Python → MySQL → Power BI**
 
-## 📊 Power BI Dashboard
+##  Power BI Dashboard
 
 ![Mobile App Dashboard](mobile_Dashboard.png)
 
